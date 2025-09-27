@@ -1,0 +1,15 @@
+title: <p align="center"> Muskaan Gabra </p>
+description: >
+  <p align="center">
+  <a href="/pdf/resume.pdf">Resume</a> |
+  <a href="https://www.linkedin.com/in/muskaan-gabra/">LinkedIn</a> |
+  <a href="https://github.com/gabramuskaan">GitHub</a>
+  <br><br>
+  Passionate about Data Science, Generative AI, and Software Engineering.
+  Skilled in building scalable pipelines, AI assistants, and automation solutions.
+  </p>
+show_downloads: false
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+theme: jekyll-theme-minimal
